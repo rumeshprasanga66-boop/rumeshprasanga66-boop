@@ -168,6 +168,7 @@ $ openwriter --workflow
 | [fastapi-nextjs-ai-fullstack](https://github.com/rumeshprasanga66-boop/fastapi-nextjs-ai-fullstack) | FastAPI · Next.js · PostgreSQL | Full-stack AI starter with Redis, JWT auth, Celery, Stripe and pydantic_ai |
 | [portfolio](https://github.com/rumeshprasanga66-boop/portfolio) | Next.js · TypeScript · Framer Motion | Minimal developer portfolio built with Tailwind CSS and Prisma |
 | [ai-prompt-portfolio](https://github.com/rumeshprasanga66-boop/ai-prompt-portfolio) | HTML · CSS · JavaScript | Static site about prompt engineering and practical AI prompts |
+| [freecodecamp-back-end-development-and-apis](https://github.com/rumeshprasanga66-boop/freecodecamp-back-end-development-and-apis) | Node.js · Express · MongoDB | All five freeCodeCamp Back End Development and APIs certification projects with automated user-story tests |
 
 More experiments, starter templates and notes in [all repositories](https://github.com/rumeshprasanga66-boop?tab=repositories).
 
